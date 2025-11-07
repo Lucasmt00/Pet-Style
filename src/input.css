@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --color-laranja: oklch(0.7015 0.185 58.75);
+}
